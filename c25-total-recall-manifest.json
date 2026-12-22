@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/docs",
+  "stack": [
+    ".html(4)",
+    ".md(3)",
+    ".json(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 docs | Constellation-25",
+  "file_count": 16,
+  "gh_pages_url": "https://faceprintpay.github.io/docs/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/AiKre8tive_ONE/monorepo/docs/anarsec_tails.md",
+    "recovered://ALL-FILES/termux_home/agentik/docs/README.md",
+    "recovered://ALL-FILES/termux_home/agentik/docs/deployment.md",
+    "recovered://ALL-FILES/termux_home/archives/agentik/agentik/docs/README.md",
+    "recovered://ALL-FILES/termux_home/archives/agentik/agentik/docs/deployment.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/ai-web-extensions/amazongpt__docs__PRIVACY.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/ai-web-extensions/amazongpt__docs__README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/ai-web-extensions/amazongpt__docs__SECURITY.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/ai-web-extensions/amazongpt__greasemonkey__docs__PRIVACY.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/ai-web-extensions/amazongpt__greasemonkey__docs__README.md"
+  ],
+  "synced_at": "2026-12-21T21:23:27.656271"
+}
